@@ -1,0 +1,12 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ECommerceProject.Domain.Entities
+{
+    public class ProductType:BaseEntity
+    {
+        public string Name { get; set; } = null!;
+        public ICollection<Product> Products { get; set; } = [];
+    }
+}
